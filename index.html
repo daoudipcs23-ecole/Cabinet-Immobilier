@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo='; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Astrale Immobilier</title>
+<meta name="description" content="Cabinet immobilier indépendant : vente, achat, location, gestion et investissement.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@200;400;600&display=swap">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="amb" aria-hidden="true"></canvas>
+<div class="prog" id="prog"></div>
+<div class="cur" id="cur" aria-hidden="true"></div>
+<div class="pv" id="pv" aria-hidden="true"><canvas id="cvPv"></canvas></div>
+<a class="wa-float" id="waFloat" href="#" target="_blank" rel="noopener noreferrer" aria-label="Écrire à Astrale sur WhatsApp">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.8A8.5 8.5 0 1 1 8 19.5L3 21z"/><path d="M9 9c.5 2.5 2.5 4.5 6 6" stroke-linecap="round"/></svg>
+  WhatsApp
+</a>
+
+<header class="hd" id="hd">
+  <div class="wrap hd-in">
+    <a class="logo" href="#top" aria-label="Astrale Immobilier, accueil">
+      <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8052ff"/><stop offset="1" stop-color="#15846e"/></linearGradient></defs><polygon points="12,2 22.5,21 1.5,21" fill="url(#lg)"/></svg>
+      Astrale <span class="demo-tag">Projet fictif</span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#cabinet">Cabinet</a>
+      <a href="#services">Services</a>
+      <a href="#biens">Biens</a>
+      <a href="#methode">Méthode</a>
+      <a href="#paiement">Paiement</a>
+    </nav>
+    <a class="ghost u" href="#contact">Contact</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="wrap hero" aria-labelledby="h1">
+    <div class="hero-txt">
+      <p class="label intro-fade" id="lab1">Cabinet immobilier indépendant · Côte d'Ivoire</p>
+      <h1 class="display intro" id="h1">
+        <span class="line"><span>Chez soi,</span></span>
+        <span class="line"><span>enfin.</span></span>
+      </h1>
+      <p class="lead intro-fade">Astrale accompagne l'achat, la vente et la location, des premiers logements aux biens d'exception. Un seul interlocuteur, une estimation argumentée, des visites qui comptent.</p>
+      <div class="cta intro-fade">
+        <span class="mag"><a class="pill" href="#contact">Estimer mon bien <span class="arr">→</span></a></span>
+        <a class="ghost u" href="#biens">Voir les biens</a>
+      </div>
+      <div class="scrollhint intro-fade"><i></i>Faites défiler</div>
+    </div>
+    <div class="hero-cv" id="heroCv" aria-hidden="true"><canvas id="cvHero"></canvas></div>
+  </section>
+
+  <section class="mq" aria-hidden="true" id="mq">
+    <div class="mq-row" id="mq1"></div>
+    <div class="mq-row" id="mq2"></div>
+  </section>
+
+  <section class="mf" id="cabinet" aria-label="Manifeste">
+    <div class="mf-in">
+      <div class="wrap">
+        <p class="label">Le cabinet</p>
+        <p class="mf-p" id="mfp">Chaque bien porte une lumière de fin d'après-midi, un escalier que l'on monte en pensant à la suite, un quartier que l'on apprend à aimer. Nous écoutons d'abord, nous estimons avec honnêteté, puis nous présentons chaque bien aux personnes qui lui ressemblent.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap svc-grid" id="services">
+    <div class="svc-head rv">
+      <p class="label">Services</p>
+      <h2 class="h2">Quatre métiers, une même exigence.</h2>
+    </div>
+    <div class="svc-list" id="svcList">
+      <div class="svc open rv" tabindex="0" role="button" aria-expanded="true">
+        <div class="svc-h"><h3 class="h3">Vente</h3><span class="plus"></span></div>
+        <div class="svc-b"><div><p>Estimation argumentée, mise en valeur, diffusion ciblée et négociation jusqu'à la signature chez le notaire.</p></div></div>
+      </div>
+      <div class="svc rv" data-d="80" tabindex="0" role="button" aria-expanded="false">
+        <div class="svc-h"><h3 class="h3">Achat</h3><span class="plus"></span></div>
+        <div class="svc-b"><div><p>Recherche sur cahier des charges, accès à des biens avant leur diffusion, accompagnement jusqu'à la remise des clés.</p></div></div>
+      </div>
+      <div class="svc rv" data-d="160" tabindex="0" role="button" aria-expanded="false">
+        <div class="svc-h"><h3 class="h3">Location et gestion</h3><span class="plus"></span></div>
+        <div class="svc-b"><div><p>Sélection des locataires, quittances, travaux et suivi comptable. Vous gardez la vue d'ensemble sans la charge.</p></div></div>
+      </div>
+      <div class="svc rv" data-d="240" tabindex="0" role="button" aria-expanded="false">
+        <div class="svc-h"><h3 class="h3">Investissement</h3><span class="plus"></span></div>
+        <div class="svc-b"><div><p>Analyse de rendement, fiscalité, financement. Les chiffres sont posés sur la table avant toute décision.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" aria-label="Le cabinet en chiffres">
+    <p class="note rv">Chiffres fictifs, pour la démonstration.</p>
+    <div class="stats">
+      <div class="stat rv"><span class="n"><span class="num" data-to="1240">1 240</span></span><p>ventes signées depuis l'ouverture du cabinet.</p></div>
+      <div class="stat rv" data-d="100"><span class="n"><span class="num" data-to="34">34</span><small>jours</small></span><p>de délai moyen entre la mise en vente et l'offre.</p></div>
+      <div class="stat rv" data-d="200"><span class="n"><span class="num" data-to="98">98</span><small>%</small></span><p>des mandats vendus au prix de l'estimation, à 5 % près.</p></div>
+      <div class="stat rv" data-d="300"><span class="n"><span class="num" data-to="18">18</span><small>ans</small></span><p>d'expérience sur le marché local.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap biens" id="biens">
+    <div class="biens-head rv">
+      <div>
+        <p class="label">Biens à la une</p>
+        <h2 class="h2">Une sélection du moment.</h2>
+      </div>
+    </div>
+    <div class="rows" id="rows">
+      <a class="row rv" href="#contact" data-shape="villa">
+        <span class="r-name"><span class="r-title">Villa Zénith</span><span class="r-type">Villa contemporaine</span></span>
+        <span class="r-spec">Cocody · 6 pièces · 280 m² · terrain de 1 200 m² · piscine</span>
+        <span class="r-price">185 000 000 FCFA</span><span class="r-arr" aria-hidden="true">→</span>
+      </a>
+      <a class="row rv" href="#contact" data-shape="tower">
+        <span class="r-name"><span class="r-title">Penthouse Orion</span><span class="r-type">Appartement dernier étage</span></span>
+        <span class="r-spec">Plateau · 4 pièces · 165 m² · terrasse de 60 m² · deux parkings</span>
+        <span class="r-price">125 000 000 FCFA</span><span class="r-arr" aria-hidden="true">→</span>
+      </a>
+      <a class="row rv" href="#contact" data-shape="loft">
+        <span class="r-name"><span class="r-title">Loft Atelier</span><span class="r-type">Loft</span></span>
+        <span class="r-spec">Marcory · 3 pièces · 120 m² · 4,2 m sous plafond · verrière</span>
+        <span class="r-price">68 000 000 FCFA</span><span class="r-arr" aria-hidden="true">→</span>
+      </a>
+      <a class="row rv" href="#contact" data-shape="maison">
+        <span class="r-name"><span class="r-title">Maison de la Source</span><span class="r-type">Maison de caractère</span></span>
+        <span class="r-spec">Bingerville · 5 pièces · 210 m² · jardin arboré · véranda</span>
+        <span class="r-price">92 000 000 FCFA</span><span class="r-arr" aria-hidden="true">→</span>
+      </a>
+      <a class="row rv" href="#contact" data-shape="residence">
+        <span class="r-name"><span class="r-title">Résidence Lyra</span><span class="r-type">Investissement</span></span>
+        <span class="r-spec">Angré · T2 · 46 m² · loué · rendement estimé à 7 %</span>
+        <span class="r-price">34 000 000 FCFA</span><span class="r-arr" aria-hidden="true">→</span>
+      </a>
+    </div>
+    <p class="note">Exemples de biens, de quartiers et de prix en FCFA, à remplacer par votre catalogue.</p>
+  </section>
+
+  <section class="wrap" id="methode" aria-label="Méthode">
+    <div class="steps-grid">
+      <div class="steps-text">
+        <div class="step steps-intro act">
+          <p class="label">Méthode</p>
+          <h2 class="h2">Quatre temps, du premier rendez-vous aux clés.</h2>
+        </div>
+        <div class="step" data-i="0">
+          <p class="label">Étape 1</p>
+          <h3 class="h3">Écoute</h3>
+          <p>Un premier rendez-vous sans dossier à remplir. Nous comprenons votre projet, vos délais, ce qui compte vraiment pour vous.</p>
+        </div>
+        <div class="step" data-i="1">
+          <p class="label">Étape 2</p>
+          <h3 class="h3">Estimation</h3>
+          <p>Ventes comparables du secteur, état du bien, tendance du marché. Vous recevez un prix argumenté et une fourchette.</p>
+        </div>
+        <div class="step" data-i="2">
+          <p class="label">Étape 3</p>
+          <h3 class="h3">Mise en valeur</h3>
+          <p>Photos, plans, visites, diffusion. Le bien est présenté sous son meilleur jour, aux acquéreurs qui l'attendent.</p>
+        </div>
+        <div class="step" data-i="3">
+          <p class="label">Étape 4</p>
+          <h3 class="h3">Signature</h3>
+          <p>Offre, compromis, financement, acte. Nous suivons chaque étape jusqu'à la remise des clés.</p>
+        </div>
+      </div>
+      <div class="vis" aria-hidden="true">
+        <canvas id="cvSteps"></canvas>
+        <div class="vis-tag" id="visTag"><b>Écoute</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap pay" id="paiement" aria-labelledby="payh">
+    <div class="pay-grid">
+      <div class="pay-head rv">
+        <p class="label">Paiement · simulation</p>
+        <h2 class="h2" id="payh">Réservez et payez depuis votre téléphone.</h2>
+        <p class="lead muted">Choisissez votre mobile money, envoyez le montant, puis confirmez sur WhatsApp avec votre preuve de paiement.</p>
+      </div>
+      <form class="pay-form rv" data-d="100" id="payForm" autocomplete="off">
+        <div class="fld">
+          <label for="payBien">Bien concerné</label>
+          <select id="payBien">
+            <option>Villa Zénith</option>
+            <option>Penthouse Orion</option>
+            <option>Loft Atelier</option>
+            <option>Maison de la Source</option>
+            <option>Résidence Lyra</option>
+            <option>Autre demande</option>
+          </select>
+        </div>
+        <div class="fld">
+          <span class="fl" id="lblMotif">Motif</span>
+          <div class="chips" role="group" aria-labelledby="lblMotif" id="chMotif">
+            <button type="button" class="chip" data-v="Frais de visite" aria-pressed="false">Frais de visite</button>
+            <button type="button" class="chip" data-v="Acompte de réservation" aria-pressed="true">Acompte de réservation</button>
+            <button type="button" class="chip" data-v="Loyer et caution" aria-pressed="false">Loyer et caution</button>
+          </div>
+        </div>
+        <div class="fld">
+          <label for="payAmt">Montant</label>
+          <div class="amt"><input id="payAmt" type="text" inputmode="numeric" maxlength="14" value="100 000"><span>FCFA</span></div>
+        </div>
+        <div class="fld">
+          <span class="fl" id="lblMode">Payer avec</span>
+          <div class="chips" role="group" aria-labelledby="lblMode" id="chMode">
+            <button type="button" class="chip" data-v="wave" aria-pressed="true">Wave</button>
+            <button type="button" class="chip" data-v="orange" aria-pressed="false">Orange Money</button>
+            <button type="button" class="chip" data-v="mtn" aria-pressed="false">MTN MoMo</button>
+            <button type="button" class="chip" data-v="moov" aria-pressed="false">Moov Money</button>
+          </div>
+        </div>
+        <div class="pay-out" aria-live="polite">
+          <p class="po-t">Envoyez <b id="oAmt">100 000 FCFA</b> avec <b id="oMode">Wave</b></p>
+          <div class="co-l"><small>Au numéro</small><span id="oNum">00 00 00 00 00</span><button class="copy" type="button" id="cpNum" data-copy="00 00 00 00 00">Copier</button></div>
+          <div class="co-l"><small>Référence à indiquer</small><span id="oRef">AST-0000</span><button class="copy" type="button" id="cpRef" data-copy="AST-0000">Copier</button></div>
+          <div class="co-l"><small>Nom du compte</small><span>Compte fictif de démonstration</span></div>
+          <div><span class="mag"><a class="pill" id="waPay" href="#" target="_blank" rel="noopener noreferrer">Confirmer sur WhatsApp <span class="arr">→</span></a></span></div>
+          <p class="note">Simulation pour portfolio : aucun argent n'est envoyé et aucun numéro n'est réel. Sur un vrai site, le client paie dans son application mobile money, n'envoie de l'argent qu'au numéro affiché et ne communique jamais son code secret.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="wrap contact" id="contact">
+    <p class="label rv">Contact</p>
+    <h2 class="display rv">Parlons de votre projet.</h2>
+    <div class="contact-grid">
+      <p class="lead rv">Décrivez votre bien ou votre recherche. Nous répondons sur WhatsApp dans la journée et proposons un rendez-vous sans engagement.</p>
+      <div class="co rv" data-d="120">
+        <div class="co-l"><small>E-mail</small><span id="mail">contact@exemple.com</span><button class="copy" type="button" data-copy="contact@exemple.com">Copier</button></div>
+        <div class="co-l"><small>WhatsApp et téléphone</small><span>+225 00 00 00 00 00</span><button class="copy" type="button" data-copy="+225 00 00 00 00 00">Copier</button></div>
+        <div class="co-l"><small>Horaires</small><span>Lundi au samedi, 9 h à 19 h</span></div>
+        <div><span class="mag"><a class="pill" id="waMain" href="#" target="_blank" rel="noopener noreferrer">Écrire sur WhatsApp <span class="arr">→</span></a></span></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="wrap foot">
+    <span>© 2026 Astrale · Projet de démonstration pour portfolio. Agence, biens, prix, chiffres et numéros fictifs.</span>
+    <span>Paiement par Wave, Orange Money, MTN MoMo et Moov Money</span>
+  </footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
